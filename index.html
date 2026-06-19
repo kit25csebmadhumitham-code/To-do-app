@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced To-Do App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Task Manager</h1>
+<button id="themeBtn">🌙</button>
+</header>
+
+<div class="container">
+
+<div class="input-section">
+
+<input type="text" id="taskInput" placeholder="Enter task">
+
+<select id="priority">
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select>
+
+<input type="date" id="date">
+
+<button id="addBtn">Add Task</button>
+
+</div>
+
+<input type="text" id="search" placeholder="Search task...">
+
+<div class="filters">
+<button onclick="showAll()">All</button>
+<button onclick="showActive()">Active</button>
+<button onclick="showCompleted()">Completed</button>
+</div>
+
+<div class="stats">
+<p>Total: <span id="total">0</span></p>
+<p>Completed: <span id="completed">0</span></p>
+<p>Pending: <span id="pending">0</span></p>
+</div>
+
+<div class="progress-container">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
